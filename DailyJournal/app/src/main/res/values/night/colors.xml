@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ocean_dark">#021B3A</color>
+    <color name="ocean_primary">#0A2A66</color>
+    <color name="ocean_light">#1B3B6F</color>
+    <color name="ocean_accent">#0288D1</color>
+    <color name="white">#121212</color>
+    <color name="black">#FFFFFF</color>
+</resources>
